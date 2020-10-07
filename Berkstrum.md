@@ -4,4 +4,4 @@ The town closest to the folding lands. The town itself is really more of meeting
 You can buy hay, fresh produce or even livestock for the right price. They seem to be nothing more than farmers.
 
 ## Secrets
-One of the vendors has found a magic fruit. He calls it Dave's melon despite clearly being a gourd. It has a mysterious origin and he is the only one who has them. It contains no auras or any distinction of being magical/enchanted.
+[Dave](https://github.com/ZXYmania/Dnd/wiki/Dave-Bonui) has found a magic fruit. He calls it Dave's melon despite clearly being a gourd. It has a mysterious origin and he is the only one who has them. It contains no auras or any distinction of being magical/enchanted.
