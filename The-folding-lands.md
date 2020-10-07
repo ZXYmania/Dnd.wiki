@@ -6,3 +6,4 @@ Some of the terrains that can be found in the folding lands.
 
 * [The quiet Sea](https://github.com/ZXYmania/Dnd/wiki/The-Quiet-Sea)
 * [The howling Valley](https://github.com/ZXYmania/Dnd/wiki/The-Roaring-Valley)
+* [The piercing cliffs](https://github.com/ZXYmania/Dnd/wiki/The-piercing-cliffs)
