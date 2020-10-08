@@ -4,7 +4,7 @@ A vast valley where the floor is masked by fog. There's no way to say how deep i
 ## Bats
 Hidden in the shadows of the peaks a flock of millions of bats await. They are identical to bats page 319 except when you are caught by them between 4 and 7 grapple you. They cannot use echo location while the blustering of the valley is at it's peak. 
 ## Souls
- The fog contains souls any who enter must make **wisdom saving throws** every time a soul is attracted to them. If they fail they are **possessed**.
+ The fog contains [souls](https://github.com/ZXYmania/Dnd/wiki/Souls) any who enter must make **wisdom saving throws** every time a soul is attracted to them. If they fail they are **possessed**.
  Some souls may be murderers others, others thieves and liars. There are a few souls who can lead the crew on their way.
 
 # Secrets
