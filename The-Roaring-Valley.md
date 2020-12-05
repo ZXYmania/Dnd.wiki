@@ -8,4 +8,4 @@ Hidden in the shadows of the peaks a flock of millions of bats await. They are i
  Some souls may be murderers others, others thieves and liars. There are a few souls who can lead the crew on their way.
 
 # Secrets
-One of the caves lead to the demon bat.
+One of the caves lead to the [demon bat](https://github.com/ZXYmania/Dnd/wiki/Bat-Demon).
